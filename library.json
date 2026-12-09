@@ -1,45 +1,104 @@
 {
+  "version": 2,
+  "chunk_size": 972800,
   "songs": [
     {
       "id": "astronomia",
       "title": "Astronomia",
       "artist": "Tony Igy",
+      "bpm": 130.8,
+      "preview": 35321,
       "endmsc": "astronomia.endmsc",
+      "chunks": [
+        "astronomia.part001",
+        "astronomia.part002",
+        "astronomia.part003"
+      ],
+      "size": 2478893,
+      "sha256": "6c1fbe9edd33fca581043160d168275cd4efef72603ffdddb9ae16874b4a2f48",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/astronomia.endmsc"
     },
     {
       "id": "beethoven",
       "title": "Beethoven Blessing",
       "artist": "Nauts",
+      "bpm": 170.0,
+      "preview": 30000,
       "endmsc": "beethoven.endmsc",
+      "chunks": [
+        "beethoven.part001",
+        "beethoven.part002",
+        "beethoven.part003",
+        "beethoven.part004",
+        "beethoven.part005",
+        "beethoven.part006",
+        "beethoven.part007"
+      ],
+      "size": 6466208,
+      "sha256": "bcdbe48cbd3378593ea53a19710e04f534d0e597ae162da1f2f7f56ea4b7b25d",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/beethoven.endmsc"
     },
     {
       "id": "breakover",
       "title": "Breakover",
       "artist": "Unknown",
+      "bpm": 93.1,
+      "preview": 40549,
       "endmsc": "breakover.endmsc",
+      "chunks": [
+        "breakover.part001",
+        "breakover.part002",
+        "breakover.part003",
+        "breakover.part004"
+      ],
+      "size": 3539911,
+      "sha256": "68ee41a30020784bd933a8fc930763b253043d3c9749cb9ac0b79c3bee62068d",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/breakover.endmsc"
     },
     {
       "id": "neon_overdrive",
       "title": "NEON OVERDRIVE",
       "artist": "ENDGROS SYSTEM",
+      "bpm": 150.0,
+      "preview": 0,
       "endmsc": "demo.endmsc",
+      "chunks": [
+        "neon_overdrive.part001"
+      ],
+      "size": 485022,
+      "sha256": "53d1e11b99825b943dfda9da6b41d476305fa188d533252be17062e4797c0aa5",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/demo.endmsc"
     },
     {
       "id": "grrrls",
       "title": "GRRRLS",
       "artist": "AViVA",
+      "bpm": 89.8,
+      "preview": 80078,
       "endmsc": "grrrls.endmsc",
+      "chunks": [
+        "grrrls.part001",
+        "grrrls.part002",
+        "grrrls.part003",
+        "grrrls.part004",
+        "grrrls.part005"
+      ],
+      "size": 4751077,
+      "sha256": "c3b61e9481a01554effaebecc1f3e0d7810c2a9c666e2ce51e1e193e8276ec50",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/grrrls.endmsc"
     },
     {
       "id": "rush_e",
       "title": "Rush E",
       "artist": "ENDERGROS SYNTH",
+      "bpm": 130.0,
+      "preview": 11076,
       "endmsc": "rushe.endmsc",
+      "chunks": [
+        "rush_e.part001"
+      ],
+      "size": 335462,
+      "sha256": "ab8301daa59a0fa060b4b161142facf120a15a7e0f61e181fd526c1058079bd6",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/rushe.endmsc"
     }
   ]
