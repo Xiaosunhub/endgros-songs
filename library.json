@@ -1,0 +1,46 @@
+{
+  "songs": [
+    {
+      "id": "astronomia",
+      "title": "Astronomia",
+      "artist": "Tony Igy",
+      "endmsc": "astronomia.endmsc",
+      "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/astronomia.endmsc"
+    },
+    {
+      "id": "beethoven",
+      "title": "Beethoven Blessing",
+      "artist": "Nauts",
+      "endmsc": "beethoven.endmsc",
+      "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/beethoven.endmsc"
+    },
+    {
+      "id": "breakover",
+      "title": "Breakover",
+      "artist": "Unknown",
+      "endmsc": "breakover.endmsc",
+      "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/breakover.endmsc"
+    },
+    {
+      "id": "neon_overdrive",
+      "title": "NEON OVERDRIVE",
+      "artist": "ENDGROS SYSTEM",
+      "endmsc": "demo.endmsc",
+      "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/demo.endmsc"
+    },
+    {
+      "id": "grrrls",
+      "title": "GRRRLS",
+      "artist": "AViVA",
+      "endmsc": "grrrls.endmsc",
+      "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/grrrls.endmsc"
+    },
+    {
+      "id": "rush_e",
+      "title": "Rush E",
+      "artist": "ENDERGROS SYNTH",
+      "endmsc": "rushe.endmsc",
+      "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/rushe.endmsc"
+    }
+  ]
+}
