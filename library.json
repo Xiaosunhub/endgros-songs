@@ -3,6 +3,23 @@
   "chunk_size": 972800,
   "songs": [
     {
+      "id": "afterdawn",
+      "title": "After Dawn",
+      "artist": "S9ryne",
+      "bpm": 73.3,
+      "preview": 61879,
+      "endmsc": "afterdawn.endmsc",
+      "chunks": [
+        "afterdawn.part001",
+        "afterdawn.part002",
+        "afterdawn.part003",
+        "afterdawn.part004"
+      ],
+      "size": 3458626,
+      "sha256": "2b5d010da4b7216b43d55f2315dd8a00e0a2325a7997dfb44c1a4be90f11025d",
+      "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/afterdawn.endmsc"
+    },
+    {
       "id": "astronomia",
       "title": "Astronomia",
       "artist": "Tony Igy",
