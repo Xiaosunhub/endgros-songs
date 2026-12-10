@@ -14,8 +14,8 @@
         "astronomia.part002",
         "astronomia.part003"
       ],
-      "size": 2478893,
-      "sha256": "6c1fbe9edd33fca581043160d168275cd4efef72603ffdddb9ae16874b4a2f48",
+      "size": 2484976,
+      "sha256": "dbeee88b8196de31791be854a93b603063691c5f64fc2bf9725c73b7e20945be",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/astronomia.endmsc"
     },
     {
@@ -34,8 +34,8 @@
         "beethoven.part006",
         "beethoven.part007"
       ],
-      "size": 6466208,
-      "sha256": "bcdbe48cbd3378593ea53a19710e04f534d0e597ae162da1f2f7f56ea4b7b25d",
+      "size": 6472293,
+      "sha256": "add6776d69d571b12a91e50252b57db686cdd6d0e00aea01ae0f2e24e5294120",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/beethoven.endmsc"
     },
     {
@@ -51,22 +51,22 @@
         "breakover.part003",
         "breakover.part004"
       ],
-      "size": 3544061,
-      "sha256": "dbcd828f684dada2c512ac55312acc8156da39d1de3189a78b3fac32f37015c5",
+      "size": 3550144,
+      "sha256": "787f8328e8b75b810a2f5f2e09f5c9639cc2c535a16a6b2c44368916a3aae364",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/breakover.endmsc"
     },
     {
-      "id": "neon_overdrive",
+      "id": "demo",
       "title": "NEON OVERDRIVE",
       "artist": "ENDGROS SYSTEM",
       "bpm": 150.0,
       "preview": 0,
       "endmsc": "demo.endmsc",
       "chunks": [
-        "neon_overdrive.part001"
+        "demo.part001"
       ],
-      "size": 485022,
-      "sha256": "53d1e11b99825b943dfda9da6b41d476305fa188d533252be17062e4797c0aa5",
+      "size": 491106,
+      "sha256": "de8bf148b0d751b029cee6abba21a9c4128db06d253f2f1d0eaf9e4160043b19",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/demo.endmsc"
     },
     {
@@ -83,22 +83,22 @@
         "grrrls.part004",
         "grrrls.part005"
       ],
-      "size": 4751077,
-      "sha256": "c3b61e9481a01554effaebecc1f3e0d7810c2a9c666e2ce51e1e193e8276ec50",
+      "size": 4757161,
+      "sha256": "455a2f82f54067e9c62da1bad5c6a7da243cbbb6a93bfad6d31f9fd70494c9c9",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/grrrls.endmsc"
     },
     {
-      "id": "rush_e",
+      "id": "rushe",
       "title": "Rush E",
       "artist": "ENDERGROS SYNTH",
       "bpm": 130.0,
       "preview": 11076,
       "endmsc": "rushe.endmsc",
       "chunks": [
-        "rush_e.part001"
+        "rushe.part001"
       ],
-      "size": 335462,
-      "sha256": "ab8301daa59a0fa060b4b161142facf120a15a7e0f61e181fd526c1058079bd6",
+      "size": 341543,
+      "sha256": "fbc31c4da7e92489b6c741ad142f818e413981e43027c8b44fa648f859759972",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/rushe.endmsc"
     }
   ]
