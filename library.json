@@ -20,22 +20,6 @@
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/afterdawn.endmsc"
     },
     {
-      "id": "astronomia",
-      "title": "Astronomia",
-      "artist": "Tony Igy",
-      "bpm": 130.8,
-      "preview": 35321,
-      "endmsc": "astronomia.endmsc",
-      "chunks": [
-        "astronomia.part001",
-        "astronomia.part002",
-        "astronomia.part003"
-      ],
-      "size": 2493373,
-      "sha256": "52411a692a5591c3dbe9c32805850dcef45e4af44ac5e951827070dfd8ace8d7",
-      "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/astronomia.endmsc"
-    },
-    {
       "id": "beethoven",
       "title": "Beethoven Blessing",
       "artist": "Nauts",
