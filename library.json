@@ -52,8 +52,8 @@
         "breakover.part003",
         "breakover.part004"
       ],
-      "size": 3564357,
-      "sha256": "ddf4815f28894853e0d35851fe92e8f9cbe9acce19b775eb167a97af0bf3f4cf",
+      "size": 3578697,
+      "sha256": "0cfd7000fdfe585aafdec2435208f71de20861faddd63e2667790624ce90aca9",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/breakover.endmsc"
     },
     {
@@ -66,8 +66,8 @@
       "chunks": [
         "neon_overdrive.part001"
       ],
-      "size": 487702,
-      "sha256": "58fe4bd70a6634a7ffaaf2fb6defe35468ed8f7c97992889e536a65e4cbd6c12",
+      "size": 492412,
+      "sha256": "77d761ad5c46320fb4fd32e7555b1fa74c7dc1cc952e49dcd91236478465b7c0",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/demo.endmsc"
     },
     {
