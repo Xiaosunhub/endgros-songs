@@ -15,8 +15,8 @@
         "afterdawn.part003",
         "afterdawn.part004"
       ],
-      "size": 3472473,
-      "sha256": "43fbf643bdffe34fc5be4521dee09a91aa2467318675d4edb6d880a79e8c754b",
+      "size": 3475492,
+      "sha256": "8ba0c0def5949efc621b2ac88b05686373b90d15ef8ef68081bd5a4529c758c2",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/afterdawn.endmsc"
     },
     {
@@ -35,8 +35,8 @@
         "beethoven.part006",
         "beethoven.part007"
       ],
-      "size": 6485548,
-      "sha256": "b199ca07c9a46a8a9776ef97110837a009c3a38bb36270b252f764da97a08cc5",
+      "size": 6488671,
+      "sha256": "3820f60af63c26bb1795e3a03264c8390c154935b1b8217fad76d1b8f14ecd1b",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/beethoven.endmsc"
     },
     {
@@ -52,8 +52,8 @@
         "breakover.part003",
         "breakover.part004"
       ],
-      "size": 3578697,
-      "sha256": "0cfd7000fdfe585aafdec2435208f71de20861faddd63e2667790624ce90aca9",
+      "size": 3581537,
+      "sha256": "bae9999bb5dcaf9b1746f7dc9c7e665d5391c1394bfdd4f8972c779d1eac71cb",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/breakover.endmsc"
     },
     {
@@ -66,8 +66,8 @@
       "chunks": [
         "neon_overdrive.part001"
       ],
-      "size": 492412,
-      "sha256": "77d761ad5c46320fb4fd32e7555b1fa74c7dc1cc952e49dcd91236478465b7c0",
+      "size": 492957,
+      "sha256": "4476675fef76263a4c3175677ec225b4ebf79635258e7248b8dcf69462ad925e",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/demo.endmsc"
     },
     {
@@ -84,8 +84,8 @@
         "grrrls.part004",
         "grrrls.part005"
       ],
-      "size": 4778490,
-      "sha256": "5b4ee1cd67e330ac26bd2c7c918adc857b782b49b2458b9793ae06c2d9f0368d",
+      "size": 4782388,
+      "sha256": "001d68ef1bcedab5d1388d1f393e476b3f633b8fb3010dbe90e78267d59e1f70",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/grrrls.endmsc"
     },
     {
@@ -98,8 +98,8 @@
       "chunks": [
         "rush_e.part001"
       ],
-      "size": 342300,
-      "sha256": "d90c9d9f1d4283b00908655b228004f1996c7ddc56cf98aae9315c797b47810e",
+      "size": 343531,
+      "sha256": "e0f5aadf949db8b05611d5f7d70824f2a89f8e8130e5e3da74eb399914c778cb",
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/rushe.endmsc"
     }
   ]
