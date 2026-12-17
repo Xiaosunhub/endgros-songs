@@ -71,6 +71,23 @@
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/demo.endmsc"
     },
     {
+      "id": "djtiton",
+      "title": "Windows XP",
+      "artist": "DJ Titon",
+      "bpm": 100.3,
+      "preview": 30000,
+      "endmsc": "djtiton.endmsc",
+      "chunks": [
+        "djtiton.part001",
+        "djtiton.part002",
+        "djtiton.part003",
+        "djtiton.part004"
+      ],
+      "size": 3600466,
+      "sha256": "62f26b933671b5dccde0d2bec959385b0a443280655280b93e87466155b72337",
+      "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/djtiton.endmsc"
+    },
+    {
       "id": "grrrls",
       "title": "GRRRLS",
       "artist": "AViVA",
