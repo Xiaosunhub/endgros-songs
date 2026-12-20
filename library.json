@@ -122,6 +122,22 @@
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/level.endmsc"
     },
     {
+      "id": "rush_e2",
+      "title": "Rush E 2",
+      "artist": "Sheet Music Boss",
+      "bpm": 186.2,
+      "preview": 30000,
+      "endmsc": "rush_e2.endmsc",
+      "chunks": [
+        "rush_e2.part001",
+        "rush_e2.part002",
+        "rush_e2.part003"
+      ],
+      "size": 2685399,
+      "sha256": "4232f624a816fc98ee13458d6c8f89ef572a940878ca56be2ed000cd0e7e80ef",
+      "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/rush_e2.endmsc"
+    },
+    {
       "id": "rush_e",
       "title": "Rush E",
       "artist": "ENDERGROS SYNTH",
