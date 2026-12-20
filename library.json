@@ -106,6 +106,22 @@
       "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/grrrls.endmsc"
     },
     {
+      "id": "level",
+      "title": "Level!",
+      "artist": "Dapper Husky",
+      "bpm": 150.0,
+      "preview": 30000,
+      "endmsc": "level.endmsc",
+      "chunks": [
+        "level.part001",
+        "level.part002",
+        "level.part003"
+      ],
+      "size": 2723669,
+      "sha256": "c89f48a13491167ff094b02cabb1452616906c54a23bdf0e65c2f8d23729007a",
+      "url": "https://raw.githubusercontent.com/Xiaosunhub/endgros-songs/main/level.endmsc"
+    },
+    {
       "id": "rush_e",
       "title": "Rush E",
       "artist": "ENDERGROS SYNTH",
